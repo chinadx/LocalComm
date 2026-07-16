@@ -1,0 +1,21 @@
+# Build artifacts
+build/bin/
+frontend/dist/
+frontend/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependency files
+go.sum
+frontend/package-lock.json
+
+# Wails generated
+frontend/wailsjs/
