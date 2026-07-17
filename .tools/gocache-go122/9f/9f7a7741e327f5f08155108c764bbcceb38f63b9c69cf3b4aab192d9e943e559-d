@@ -1,7 +1,0 @@
-./ansicolors.go
-./color.go
-./screen.go
-./style.go
-./templatehelper.go
-./termenv.go
-./termenv_windows.go
