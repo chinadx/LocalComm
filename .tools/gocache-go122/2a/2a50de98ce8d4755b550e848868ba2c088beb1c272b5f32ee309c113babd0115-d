@@ -1,0 +1,4 @@
+./dev.go
+./dev_windows.go
+./stdout_scanner.go
+./watcher.go
